@@ -10,6 +10,7 @@ def driver():
     options = webdriver.ChromeOptions()
     if config_obj.HEADLESS:
         options.add_argument("--headless=new")
+        options.add_argument("--window-size=1920,1080")
     if config_obj.IS_INCOGNITO:
         options.add_argument("--incognito")
     chrome_driver = webdriver.Chrome(options=options)
